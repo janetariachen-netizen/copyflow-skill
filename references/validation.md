@@ -103,3 +103,5 @@ Supercaly Social Agent按月服务：内容选题、制作、人工审核发布�
 ## 结构与来源检查
 
 使用本机skill-creator附带的`quick_validate.py`检查入口元数据、命名与未完成占位；另检查Markdown相对链接、36章来源表、31项触发索引、所有EPUB定位及上传文件清单。没有技能运行脚本或依赖需要测试。发布包不含原书、提取正文、原图或私人测试记录。
+
+实际结果：`Skill is valid!`；16个Markdown相对链接均存在，36章、31项触发索引连续完整，221个EPUB文件定位均存在，示例字符数复算相符。安装后通过本机Codex app-server的`skills/list`实测发现`copyflow`，`scope=user`、`enabled=true`，路径为`~/.codex/skills/copyflow/SKILL.md`。该发现检查没有创建模型任务，也未更改全局配置。
