@@ -1,9 +1,9 @@
 ---
-name: copyflow
+name: write-sell
 description: Draft, diagnose, and revise persuasive advertising copy using Joseph Sugarman's reader-flow, concept, objection-sequencing, and editing methods. Use for ads, sales emails, product pages, landing pages, and promotional scripts; preserve the user's intent, facts, and voice. Not a general grammar or literary style guide.
 ---
 
-# Copyflow｜文案顺流
+# Write Sell｜写出说服力
 
 让合适的读者愿意读下去、理解价值，并完成用户指定的下一步。依据 Joseph Sugarman《The Adweek Copywriting Handbook》；用原创流程应用书中思想，不模仿作者文风。
 
