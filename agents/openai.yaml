@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copyflow｜文案顺流"
+  short_description: "基于 Sugarman 方法起草、诊断与改写广告文案，保留事实和个人语气"
+  default_prompt: "请用 $copyflow 改写这段文案，保留原意与我的语气，并解释关键修改。"
